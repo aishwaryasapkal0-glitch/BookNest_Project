@@ -7,7 +7,7 @@ BookNest is a web-based online book store. It lets users browse books, view thei
 - Show books in an organised way
 - Make it easy to find a book
 - Provide a simple buying process
-- 
+  
  ## Modules
 Home Page: Shows featured books and navigation links.
 Registration and Login: Lets users create an account and sign in.
